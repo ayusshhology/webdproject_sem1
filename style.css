@@ -1,0 +1,261 @@
+
+/* Basic Design */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    color: #333333;
+}
+
+
+/* Header */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #245C3C;
+    padding: 15px;
+    color: white;
+}
+
+.header h2 {
+    color: white;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.search input {
+    padding: 10px;
+    width: 180px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #E2F0E4;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    color: #245C3C;
+    font-size: 35px;
+}
+
+.hero-image {
+    width: 40%;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #347A4F;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+/* Categories */
+
+.categories {
+    margin: 25px;
+}
+
+.categories h2 {
+    text-align: center;
+    color: #245C3C;
+}
+
+.category-box {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.category {
+    width: 30%;
+    background-color: #E2F0E4;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.category img {
+    width: 100%;
+    height: 130px;
+    border-radius: 5px;
+}
+
+
+/* Products */
+
+.products {
+    margin: 25px;
+}
+
+.products h2 {
+    text-align: center;
+    color: #245C3C;
+}
+
+.product-box {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.product {
+    width: 22%;
+    border: 1px solid #dddddd;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 140px;
+    border-radius: 5px;
+}
+
+.discount {
+    background-color: #347A4F;
+    color: white;
+    padding: 5px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.price {
+    color: #245C3C;
+    font-weight: bold;
+}
+
+.product button {
+    background-color: #245C3C;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+}
+
+
+/* Special Offer */
+
+.offer {
+    background-color: #E2F0E4;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.offer h2 {
+    color: #245C3C;
+}
+
+
+/* Why Choose Us */
+
+.why-us {
+    margin: 25px;
+}
+
+.why-us h2 {
+    text-align: center;
+    color: #245C3C;
+}
+
+.why-box {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.why {
+    width: 30%;
+    text-align: center;
+    background-color: #F5F6F2;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+/* About Section */
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #E2F0E4;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.about img {
+    width: 25%;
+    border-radius: 5px;
+}
+
+.about-text {
+    width: 65%;
+}
+
+.about-text h2 {
+    color: #245C3C;
+}
+
+
+/* Footer */
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #245C3C;
+    color: white;
+    padding: 20px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.copyright {
+    background-color: #245C3C;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 12px;
+}
